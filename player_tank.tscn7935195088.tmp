@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://cej8eiy3gf6mt"]
+
+[ext_resource type="Script" uid="uid://cifflv1dawr4v" path="res://player_tank.gd" id="1_igbbt"]
+[ext_resource type="Texture2D" uid="uid://cc1vjf6k5cqjs" path="res://assets/Tanks/tankBlue_outline.png" id="1_ttduk"]
+[ext_resource type="Texture2D" uid="uid://ivm87btvfmyd" path="res://assets/Tanks/barrelBlue_outline.png" id="2_igbbt"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8w0r3"]
+size = Vector2(52, 52)
+
+[node name="PlayerTank" type="CharacterBody2D" unique_id=162053957]
+script = ExtResource("1_igbbt")
+
+[node name="Cuerpo" type="Sprite2D" parent="." unique_id=1249731168]
+scale = Vector2(0.95, 0.95)
+texture = ExtResource("1_ttduk")
+
+[node name="Torreta" type="Sprite2D" parent="." unique_id=54517641]
+position = Vector2(0, 28)
+scale = Vector2(0.95, 0.95)
+texture = ExtResource("2_igbbt")
+
+[node name="Bocacañon" type="Marker2D" parent="Torreta" unique_id=24625410]
+position = Vector2(0, 29)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=270665328]
+shape = SubResource("RectangleShape2D_8w0r3")
